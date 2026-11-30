@@ -18,16 +18,17 @@ for f in $REPO/gameplay_req/*.json; do [ -e "$f" ] || continue
       -d "{\"videoIds\":[\"$VID\"],\"quality\":\"1080\",\"storageType\":\"apify\",\"apifyAutoDelete\":true}" > apify.json
     U=$(python3 -c "import json;d=json.load(open('apify.json'));print(d[0]['output']['url'] if d and d[0].get('status')=='succeeded' else '')" 2>>yt.log)
     [ -n "$U" ] && curl -sSL -o dl.mp4 "$U" || cat apify.json >> yt.log
+    grep -q "platform-feature-disabled\|usage limit" apify.json && { echo "APIFY_BLOQUE (quota mensuel atteint) : YouTube impossible, prendre une source TikTok" >> yt.log; touch NO_YT; }
     yt-dlp -q --skip-download --write-info-json -o "dl.%(ext)s" "$URL" >> yt.log 2>&1 || echo "{\"title\":\"$VID\",\"webpage_url\":\"$URL\"}" > dl.info.json
   fi
-  [ -s dl.mp4 ] || yt-dlp -q --no-warnings -f "bv*[vcodec^=avc1][height<=1080]/bv*[height<=1080]" --write-auto-subs --sub-langs "en.*,fr.*" --sub-format vtt \
+  [ -e NO_YT ] || [ -s dl.mp4 ] || yt-dlp -q --no-warnings -f "bv*[vcodec^=avc1][height<=1080]/bv*[height<=1080]" --write-auto-subs --sub-langs "en.*,fr.*" --sub-format vtt \
          --write-info-json -o "dl.%(ext)s" "$URL" >> yt.log 2>&1 || true
-  for pc in tv mweb web_safari android_vr; do [ -n "$(ls dl.mp4 dl.webm dl.mkv 2>/dev/null)" ] && break   # YouTube bloque souvent les serveurs GitHub
+  for pc in tv mweb web_safari android_vr; do [ -e NO_YT ] || [ -n "$(ls dl.mp4 dl.webm dl.mkv 2>/dev/null)" ] && break   # YouTube bloque souvent les serveurs GitHub
     yt-dlp -q --no-warnings --extractor-args "youtube:player_client=$pc" -f "bv*[vcodec^=avc1][height<=1080]/bv*[height<=1080]/b" --write-auto-subs --sub-langs "en.*,fr.*" --sub-format vtt \
            --write-info-json -o "dl.%(ext)s" "$URL" >> yt.log 2>&1 || true; done
   V=$(ls dl.mp4 dl.webm dl.mkv 2>/dev/null | head -1)
   if [ -z "$V" ]; then
-    (cd $REPO/atelier && python3 tg.py send "❌ Gameplay $ID : téléchargement YouTube refusé — $(tail -c 250 $W/yt.log)" 2>/dev/null) || true
+    # pas de message Telegram ici (spam) : la tâche envoie un seul message si aucune source ne marche
     cd $REPO; git checkout -q --orphan "log-g-$ID"; git rm -rqf . 2>/dev/null; cp $W/yt.log .; git add yt.log; git commit -qm "log g-$ID"; git push -qf origin "log-g-$ID"; git checkout -q main; continue
   fi
   DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V" | cut -d. -f1); BR=$(( 85*8000/(${DUR:-180}+1) )); [ $BR -gt 6000 ] && BR=6000   # src.mp4 < 90 Mo (limite GitHub 100 Mo)

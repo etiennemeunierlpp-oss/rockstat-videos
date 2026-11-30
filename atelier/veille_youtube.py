@@ -4,7 +4,7 @@ Usage : python3 atelier/veille_youtube.py   (depuis la racine du dépôt)
 - Une seule recherche Apify par jour : le résultat est gardé dans veille/youtube_<AAAA-MM-JJ>.json (la tâche de 18 h réutilise celui de 10 h).
 - Écarte les vidéos déjà utilisées (veille/gameplay_utilises.txt : une ligne « <videoId> <date> <slug> »).
 Affiche : vues | durée | date | id | titre | url"""
-import datetime, json, os, re, sys, urllib.request
+import datetime, json, os, re, sys, urllib.request, urllib.error
 os.makedirs("veille", exist_ok=True)
 day = datetime.date.today().isoformat(); cache = f"veille/youtube_{day}.json"
 if os.path.exists(cache):
@@ -15,7 +15,10 @@ else:
                        "dateFilter": "week", "lengthFilter": "under4", "sortingOrder": "relevance"}).encode()
     req = urllib.request.Request("https://api.apify.com/v2/acts/streamers~youtube-scraper/run-sync-get-dataset-items?timeout=280", body,
                                  {"Authorization": f"Bearer {tok}", "Content-Type": "application/json"})
-    items = json.load(urllib.request.urlopen(req, timeout=300))
+    try:
+        items = json.load(urllib.request.urlopen(req, timeout=300))
+    except urllib.error.HTTPError as e:
+        print("APIFY_BLOQUE", e.code, e.read()[:200].decode(errors="ignore")); print("=> YouTube impossible : prendre une source TikTok (TACHE_ARGENT §1b)"); sys.exit(0)
     json.dump(items, open(cache, "w"), ensure_ascii=False)
 used = set(l.split()[0] for l in open("veille/gameplay_utilises.txt")) if os.path.exists("veille/gameplay_utilises.txt") else set()
 def sec(d):
