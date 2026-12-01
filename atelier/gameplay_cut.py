@@ -5,6 +5,7 @@ Dans le fichier de file : "gameplay":{"src":"g-<id>","cuts":[["gp_map1",20.5,0],
 Recadrage (Etienne 23/11, d'après le reel koumaoff) : source 16:9 recoupée (on retire 4 % en haut et 12 % en bas : sous-titres
 incrustés du créateur source), bande verticale 1080x1600 au centre, fond = même image floutée (bandes de 160 px en haut/bas).
 "zone":[0.43,0.92] (option, bloc gameplay) = source verticale en écran partagé : on ne garde que cette bande (fractions de hauteur).
+Source verticale sans "zone" (01/12) : mise à l'échelle « couvrir » (largeur 1080 mini), plus d'échec ffmpeg.
 Avec zoom > 1 : la bande est prise plus serrée (gros plan sur le cadrage x)."""
 import json, os, subprocess, sys, urllib.request
 q = json.load(open(sys.argv[1])); g = q.get("gameplay") or q.get("cfg", {}).get("gameplay")   # tolère "gameplay" rangé dans cfg (bug 23/11)
@@ -23,8 +24,8 @@ for c in g["cuts"]:
     eq = "eq=brightness=0.03:gamma=1.28:saturation=1.2:contrast=1.12" if dark else "eq=saturation=1.1:contrast=1.03"
     h = int(1600 * z)
     vf = (f"{crop0},{eq},split[a][b];"
-          f"[a]scale=-2:1920,crop=1080:1920:(iw-1080)*{x}:0,boxblur=28:2,eq=brightness=-0.15[bg];"
-          f"[b]scale=-2:{h}:flags=lanczos,crop=1080:1600:(iw-1080)*{x}:(ih-1600)/2[fg];"
+          f"[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)*{x}:(ih-1920)/2,boxblur=28:2,eq=brightness=-0.15[bg];"
+          f"[b]scale={int(1080*z)}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1600:(iw-1080)*{x}:(ih-1600)/2[fg];"
           f"[bg][fg]overlay=0:160,fps=30,setsar=1")
     subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{s:.2f}", "-t", "2.5", "-i", src, "-an", "-filter_complex", vf,
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", f"{R}/{n}.mp4"], check=True)
