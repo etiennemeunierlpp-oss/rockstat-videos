@@ -18,7 +18,7 @@ if not os.path.exists(src):
 zone = g.get("zone")   # [y0, y1] en fraction de la hauteur : source TikTok en écran partagé (facecam) -> ne garder que la zone gameplay
 crop0 = f"crop=iw:ih*{zone[1]-zone[0]:.3f}:0:ih*{zone[0]:.3f}" if zone else "crop=iw:ih*0.84:0:ih*0.04"
 for c in g["cuts"]:
-    n, s, dark = c[0], float(c[1]), int(c[2]); x = float(c[3]) if len(c) > 3 else 0.5; z = max(1.0, min(1.6, float(c[4]) if len(c) > 4 else 1.0))
+    n, s, dark = c[0], float(c[1]), int(c[2]); x = float(c[3]) if len(c) > 3 else 0.5; z = 1.0  # zoom désactivé : montage naturel (Etienne 01/12)
     assert n.startswith("gp_"), n
     eq = "eq=brightness=0.03:gamma=1.28:saturation=1.2:contrast=1.12" if dark else "eq=saturation=1.1:contrast=1.03"
     h = int(1600 * z)

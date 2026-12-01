@@ -46,6 +46,7 @@ python3 fix_sans_numeros.py
 # copie AVANT sfx v5 = rendu de la vidéo Randy du 21/11 (voix Fenrir énergique, SFX v4) -> preset "v4"
 cp make_video.py make_video_v4.py
 python3 sfx_v5.py
+python3 montage_naturel.py   # coupes franches : ni zoom, ni flash, ni tremblement (Etienne 01/12)
 # 4) index de la banque disponible
 python3 - <<'PY'
 import csv,os

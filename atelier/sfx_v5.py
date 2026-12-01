@@ -31,7 +31,7 @@ NEW = '''def v2_design(S, I, cards, FX, title, bounds, sections, F, total):
             leaks.append({"src": src, "frame": s["from"] - 3, "dur": d})
         else:
             nc += 1
-            if nc % 3 == 0:   # coupes rapides : un swipe léger une coupe sur trois
+            if False:   # montage naturel (Etienne 01/12) : aucun son de swipe/zoom sur les coupes
                 sfx.append({"src": M("mk_03_swipe_zoom"), "frame": s["from"] - 4, "volume": 0.12})
     if drop:
         sfx.append({"src": M("mk_09_riser"), "frame": drop - 70, "volume": 0.35})
