@@ -1,0 +1,791 @@
+{
+ "slug": "2026-12-01_18h_glitch-coffre-sauvegarde-dunk",
+ "preset": "v4",
+ "gameplay": {
+  "src": "g-tk2-0112",
+  "cuts": [
+   [
+    "gp_t008",
+    8.0,
+    0
+   ],
+   [
+    "gp_t009",
+    9.0,
+    0
+   ],
+   [
+    "gp_t010",
+    10.0,
+    0
+   ],
+   [
+    "gp_t011",
+    11.0,
+    0
+   ],
+   [
+    "gp_t016",
+    16.0,
+    0
+   ],
+   [
+    "gp_t017",
+    17.0,
+    0
+   ],
+   [
+    "gp_t018",
+    18.0,
+    0
+   ],
+   [
+    "gp_t019",
+    19.0,
+    0
+   ],
+   [
+    "gp_t020",
+    20.0,
+    0
+   ],
+   [
+    "gp_t021",
+    21.0,
+    0
+   ],
+   [
+    "gp_t024",
+    24.0,
+    0
+   ],
+   [
+    "gp_t025",
+    25.0,
+    0
+   ],
+   [
+    "gp_t028",
+    28.0,
+    0
+   ],
+   [
+    "gp_t032",
+    32.0,
+    0
+   ],
+   [
+    "gp_t033",
+    33.0,
+    0
+   ],
+   [
+    "gp_t036",
+    36.0,
+    0
+   ],
+   [
+    "gp_t038",
+    38.0,
+    0
+   ],
+   [
+    "gp_t040",
+    40.0,
+    0
+   ],
+   [
+    "gp_t042",
+    42.0,
+    0
+   ],
+   [
+    "gp_t044",
+    44.0,
+    0
+   ],
+   [
+    "gp_t046",
+    46.0,
+    0
+   ],
+   [
+    "gp_t048",
+    48.0,
+    0
+   ],
+   [
+    "gp_t050",
+    50.0,
+    0
+   ],
+   [
+    "gp_t052",
+    52.0,
+    0
+   ],
+   [
+    "gp_t053",
+    53.0,
+    0
+   ],
+   [
+    "gp_t054",
+    54.0,
+    0
+   ],
+   [
+    "gp_t056",
+    56.0,
+    0
+   ],
+   [
+    "gp_t062",
+    62.0,
+    0
+   ],
+   [
+    "gp_t064",
+    64.0,
+    0
+   ],
+   [
+    "gp_t066",
+    66.0,
+    0
+   ],
+   [
+    "gp_t068",
+    68.0,
+    0
+   ],
+   [
+    "gp_t070",
+    70.0,
+    0
+   ],
+   [
+    "gp_t074",
+    74.0,
+    0
+   ],
+   [
+    "gp_t078",
+    78.0,
+    0
+   ],
+   [
+    "gp_t080",
+    80.0,
+    0
+   ],
+   [
+    "gp_t082",
+    82.0,
+    0
+   ],
+   [
+    "gp_t088",
+    88.0,
+    0
+   ],
+   [
+    "gp_t089",
+    89.0,
+    0
+   ],
+   [
+    "gp_t090",
+    90.0,
+    0
+   ],
+   [
+    "gp_t091",
+    91.0,
+    0
+   ],
+   [
+    "gp_t092",
+    92.0,
+    0
+   ],
+   [
+    "gp_t108",
+    108.0,
+    0
+   ],
+   [
+    "gp_t110",
+    110.0,
+    0
+   ],
+   [
+    "gp_t112",
+    112.0,
+    0
+   ],
+   [
+    "gp_t113",
+    113.0,
+    0
+   ],
+   [
+    "gp_t114",
+    114.0,
+    0
+   ],
+   [
+    "gp_t116",
+    116.0,
+    0
+   ],
+   [
+    "gp_t118",
+    118.0,
+    0
+   ],
+   [
+    "gp_t120",
+    120.0,
+    0
+   ],
+   [
+    "gp_t122",
+    122.0,
+    0
+   ],
+   [
+    "gp_t124",
+    124.0,
+    0
+   ],
+   [
+    "gp_t126",
+    126.0,
+    0
+   ],
+   [
+    "gp_t128",
+    128.0,
+    0
+   ],
+   [
+    "gp_t130",
+    130.0,
+    0
+   ],
+   [
+    "gp_t131",
+    131.0,
+    0
+   ],
+   [
+    "gp_t132",
+    132.0,
+    0
+   ],
+   [
+    "gp_t133",
+    133.0,
+    0
+   ],
+   [
+    "gp_t134",
+    134.0,
+    0
+   ],
+   [
+    "gp_t135",
+    135.0,
+    0
+   ],
+   [
+    "gp_t138",
+    138.0,
+    0
+   ],
+   [
+    "gp_t139",
+    139.0,
+    0
+   ],
+   [
+    "gp_t141",
+    141.0,
+    0
+   ],
+   [
+    "gp_t142",
+    142.0,
+    0
+   ],
+   [
+    "gp_t143",
+    143.0,
+    0
+   ],
+   [
+    "gp_t148",
+    148.0,
+    0
+   ],
+   [
+    "gp_t149",
+    149.0,
+    0
+   ],
+   [
+    "gp_t150",
+    150.0,
+    0
+   ],
+   [
+    "gp_t152",
+    152.0,
+    0
+   ],
+   [
+    "gp_t154",
+    154.0,
+    0
+   ],
+   [
+    "gp_t155",
+    155.0,
+    0
+   ],
+   [
+    "gp_t156",
+    156.0,
+    0
+   ],
+   [
+    "gp_t158",
+    158.0,
+    0
+   ],
+   [
+    "gp_t160",
+    160.0,
+    0
+   ],
+   [
+    "gp_t162",
+    162.0,
+    0
+   ],
+   [
+    "gp_t164",
+    164.0,
+    0
+   ],
+   [
+    "gp_t166",
+    166.0,
+    0
+   ],
+   [
+    "gp_t168",
+    168.0,
+    0
+   ],
+   [
+    "gp_t170",
+    170.0,
+    0
+   ],
+   [
+    "gp_t171",
+    171.0,
+    0
+   ],
+   [
+    "gp_t172",
+    172.0,
+    0
+   ],
+   [
+    "gp_t174",
+    174.0,
+    0
+   ],
+   [
+    "gp_t175",
+    175.0,
+    0
+   ],
+   [
+    "gp_t176",
+    176.0,
+    0
+   ],
+   [
+    "gp_t177",
+    177.0,
+    0
+   ],
+   [
+    "gp_t178",
+    178.0,
+    0
+   ],
+   [
+    "gp_t250",
+    250.0,
+    0
+   ],
+   [
+    "gp_t252",
+    252.0,
+    0
+   ],
+   [
+    "gp_t254",
+    254.0,
+    0
+   ],
+   [
+    "gp_t256",
+    256.0,
+    0
+   ],
+   [
+    "gp_t264",
+    264.0,
+    0
+   ],
+   [
+    "gp_t265",
+    265.0,
+    0
+   ],
+   [
+    "gp_t266",
+    266.0,
+    0
+   ],
+   [
+    "gp_t267",
+    267.0,
+    0
+   ],
+   [
+    "gp_t270",
+    270.0,
+    0
+   ],
+   [
+    "gp_t272",
+    272.0,
+    0
+   ],
+   [
+    "gp_t274",
+    274.0,
+    0
+   ],
+   [
+    "gp_t276",
+    276.0,
+    0
+   ],
+   [
+    "gp_t278",
+    278.0,
+    0
+   ],
+   [
+    "gp_t280",
+    280.0,
+    0
+   ],
+   [
+    "gp_t284",
+    284.0,
+    0
+   ],
+   [
+    "gp_t294",
+    294.0,
+    0
+   ],
+   [
+    "gp_t296",
+    296.0,
+    0
+   ],
+   [
+    "gp_t298",
+    298.0,
+    0
+   ]
+  ]
+ },
+ "thumb": [
+  "rush_tv/gp_t176.mp4",
+  1.0,
+  "200 000 $",
+  "GLITCH DU COFFRE",
+  "SAUVEGARDE + DUNK"
+ ],
+ "tg_msg": "🎬 Glitch du coffre : 200 000 $ en boucle — publication auto à 18 h sur les 4 réseaux. Réponds « stop » pour bloquer.",
+ "cfg": {
+  "title": "200 000 $ avec le coffre de ta voiture dans GTA 6",
+  "style": "v2",
+  "max_shot": 1.0,
+  "music": "music_pack/m1_1114.mp3",
+  "music_offset": 22,
+  "music_volume": 0.16,
+  "logo": "assets/logo_gta6.webp",
+  "handle": "@rockstat433",
+  "caption": "Le glitch du coffre qui te rapporte 15 600 $ par tour chez Dunk 💰 Tu le testes ce soir ? #gta6 #gtavi #gta #gta6news #lucia #argentgta6",
+  "sources": [
+   "https://www.tiktok.com/@tridzoid/video/7710036635580124447"
+  ],
+  "sections": [
+   {
+    "id": "hook",
+    "text": "Dans GTA 6, tu peux te faire 200 000 dollars avec le coffre de ta voiture, sans braquer personne. Tu remplis ton coffre de sacs de coke, tu sauvegardes, tu recharges, et tu revends à Dunk en boucle.",
+    "clips": [
+     "gp_t176",
+     "gp_t264",
+     "gp_t008",
+     "gp_t009",
+     "gp_t088",
+     "gp_t089",
+     "gp_t090",
+     "gp_t052",
+     "gp_t053",
+     "gp_t138",
+     "gp_t142",
+     "gp_t170",
+     "gp_t171",
+     "gp_t177"
+    ],
+    "fx": [
+     {
+      "type": "logo",
+      "at": 0.0,
+      "dur": 1.5,
+      "y": 640,
+      "width": 640
+     },
+     {
+      "type": "counter",
+      "to": 200000,
+      "suffix": " $",
+      "label": "EN BOUCLE",
+      "word": "dollars",
+      "dur": 2.2,
+      "y": 700
+     }
+    ]
+   },
+   {
+    "id": "abo",
+    "text": "Abonne-toi et enregistre cette vidéo si tu veux connaître toutes les astuces argent facile dans GTA 6.",
+    "clips": [
+     "gp_t016",
+     "gp_t017",
+     "gp_t018",
+     "gp_t019",
+     "gp_t020",
+     "gp_t021"
+    ],
+    "fx": [
+     {
+      "type": "subscribe",
+      "at": 0.0,
+      "dur": 2.6,
+      "y": 700
+     }
+    ]
+   },
+   {
+    "id": "1",
+    "text": "Va à l'entrepôt RideMe, le grand hangar rouge au sud de Vice-Dale County. Ouvre ta map : c'est juste sous l'aéroport. Viens avec ta propre voiture, une avec un coffre, et gare-la devant la porte.",
+    "clips": [
+     "gp_t010",
+     "gp_t011",
+     "gp_t024",
+     "gp_t025",
+     "gp_t028",
+     "gp_t032",
+     "gp_t033",
+     "gp_t036",
+     "gp_t038",
+     "gp_t040",
+     "gp_t042",
+     "gp_t044",
+     "gp_t108",
+     "gp_t110",
+     "gp_t112"
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "text": "VICE-DALE COUNTY",
+      "word": "Vice-Dale",
+      "dur": 1.5,
+      "y": 640
+     }
+    ]
+   },
+   {
+    "id": "2",
+    "text": "À l'intérieur, fouille la camionnette aux nounours : la coke est à l'arrière. Ensuite la table du bureau, puis le coffre-fort de l'armoire : tu le crochètes et tu prends la coke et le cash.",
+    "clips": [
+     "gp_t046",
+     "gp_t048",
+     "gp_t050",
+     "gp_t054",
+     "gp_t056",
+     "gp_t062",
+     "gp_t064",
+     "gp_t066",
+     "gp_t068",
+     "gp_t070",
+     "gp_t074",
+     "gp_t078",
+     "gp_t080",
+     "gp_t082",
+     "gp_t126",
+     "gp_t128"
+    ],
+    "fx": [
+     {
+      "type": "alert",
+      "text": "COFFRE-FORT",
+      "word": "coffre-fort",
+      "dur": 1.6,
+      "y": 700
+     }
+    ]
+   },
+   {
+    "id": "3",
+    "text": "Ressors et range tout dans le coffre de ta voiture : tu peux y stocker 4 sacs. Surtout, ne pars pas encore.",
+    "clips": [
+     "gp_t091",
+     "gp_t092",
+     "gp_t130",
+     "gp_t131",
+     "gp_t132",
+     "gp_t133",
+     "gp_t134",
+     "gp_t135",
+     "gp_t150",
+     "gp_t152"
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "text": "4 SACS",
+      "word": "sacs",
+      "dur": 1.5,
+      "y": 640
+     }
+    ]
+   },
+   {
+    "id": "4",
+    "text": "Maintenant le glitch : ouvre le menu, sauvegarde, puis recharge cette sauvegarde. Les sacs restent dans ton coffre, mais l'entrepôt se remplit à nouveau. Retourne dedans et recommence.",
+    "clips": [
+     "gp_t139",
+     "gp_t141",
+     "gp_t143",
+     "gp_t148",
+     "gp_t149",
+     "gp_t154",
+     "gp_t155",
+     "gp_t114",
+     "gp_t116",
+     "gp_t118",
+     "gp_t120",
+     "gp_t122",
+     "gp_t124",
+     "gp_t113"
+    ],
+    "fx": [
+     {
+      "type": "sticker",
+      "text": "GLITCH",
+      "word": "glitch",
+      "dur": 1.4,
+      "y": 700
+     }
+    ]
+   },
+   {
+    "id": "5",
+    "text": "Coffre plein ? Va au Trailer de Dunk, dans l'onglet Robberies de ta map. Ouvre le coffre et vends tout : 12 000 dollars d'un coup, puis 3 600. Chaque tour te rapporte 15 600 dollars.",
+    "clips": [
+     "gp_t156",
+     "gp_t158",
+     "gp_t160",
+     "gp_t162",
+     "gp_t164",
+     "gp_t166",
+     "gp_t168",
+     "gp_t172",
+     "gp_t174",
+     "gp_t175",
+     "gp_t178",
+     "gp_t265",
+     "gp_t266",
+     "gp_t270",
+     "gp_t267"
+    ],
+    "fx": [
+     {
+      "type": "counter",
+      "to": 15600,
+      "suffix": " $",
+      "label": "PAR TOUR",
+      "word": "rapporte",
+      "dur": 2.0,
+      "y": 640
+     }
+    ]
+   },
+   {
+    "id": "outro",
+    "text": "Ce glitch a déjà rapporté plus de 200 000 dollars en quelques tours. Fais-le avant le prochain patch. Tu le testes ce soir ? Envoie ça à un pote qui joue à GTA 6, et abonne-toi.",
+    "clips": [
+     "gp_t250",
+     "gp_t252",
+     "gp_t254",
+     "gp_t256",
+     "gp_t272",
+     "gp_t274",
+     "gp_t276",
+     "gp_t278",
+     "gp_t280",
+     "gp_t284",
+     "gp_t294",
+     "gp_t296",
+     "gp_t298",
+     "gp_t176@0.5"
+    ],
+    "fx": [
+     {
+      "type": "counter",
+      "to": 200000,
+      "suffix": " $",
+      "label": "AU TOTAL",
+      "word": "dollars",
+      "dur": 2.0,
+      "y": 700
+     },
+     {
+      "type": "sticker",
+      "text": "PARTAGE",
+      "word": "pote",
+      "dur": 1.4,
+      "y": 640
+     }
+    ]
+   }
+  ]
+ }
+}
