@@ -32,3 +32,6 @@ tk1-0112 2026-12-01 2026-12-01_10h_villa-fusil-or-watson-bay
 tk2-0112 2026-12-01 2026-12-01_18h_glitch-coffre-sauvegarde-dunk
 tk1-0212 2026-12-02 2026-12-02_10h_fourgon-blinde-chambre-forte
 tk3-0212 2026-12-02 2026-12-02_18h_jason-vend-seul-sacs-apollo
+tk1-0312 2026-12-03 (écartée : doublon glitch RideMe/Dunk 15 600 $)
+tk2-0312 2026-12-03 (écartée : doublon perroquet, < 60 000 $)
+tk3-0312 2026-12-03 (écartée : doublon camionnettes Apollo + switch + Scooter Bros)
