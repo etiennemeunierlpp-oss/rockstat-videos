@@ -35,3 +35,4 @@ tk3-0212 2026-12-02 2026-12-02_18h_jason-vend-seul-sacs-apollo
 tk1-0312 2026-12-03 (écartée : doublon glitch RideMe/Dunk 15 600 $)
 tk2-0312 2026-12-03 (écartée : doublon perroquet, < 60 000 $)
 tk3-0312 2026-12-03 (écartée : doublon camionnettes Apollo + switch + Scooter Bros)
+tk4-0312 2026-12-03 2026-12-03_18h_fleeca-tequesta-88k-solo

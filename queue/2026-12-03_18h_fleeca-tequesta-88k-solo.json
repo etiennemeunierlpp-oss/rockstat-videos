@@ -1,0 +1,962 @@
+{
+ "slug": "2026-12-03_18h_fleeca-tequesta-88k-solo",
+ "preset": "v4",
+ "gameplay": {
+  "src": "g-tk4-0312",
+  "zone": [
+   0.18,
+   0.82
+  ],
+  "cuts": [
+   [
+    "gp_t000",
+    0,
+    0
+   ],
+   [
+    "gp_t001",
+    1,
+    0
+   ],
+   [
+    "gp_t002",
+    2,
+    0
+   ],
+   [
+    "gp_t003",
+    3,
+    0
+   ],
+   [
+    "gp_t004",
+    4,
+    0
+   ],
+   [
+    "gp_t005",
+    5,
+    0
+   ],
+   [
+    "gp_t006",
+    6,
+    0
+   ],
+   [
+    "gp_t007",
+    7,
+    0
+   ],
+   [
+    "gp_t008",
+    8,
+    0
+   ],
+   [
+    "gp_t009",
+    9,
+    0
+   ],
+   [
+    "gp_t012",
+    12,
+    0
+   ],
+   [
+    "gp_t014",
+    14,
+    0
+   ],
+   [
+    "gp_t016",
+    16,
+    0
+   ],
+   [
+    "gp_t018",
+    18,
+    0
+   ],
+   [
+    "gp_t020",
+    20,
+    0
+   ],
+   [
+    "gp_t022",
+    22,
+    0
+   ],
+   [
+    "gp_t024",
+    24,
+    0
+   ],
+   [
+    "gp_t025",
+    25,
+    0
+   ],
+   [
+    "gp_t026",
+    26,
+    0
+   ],
+   [
+    "gp_t028",
+    28,
+    0
+   ],
+   [
+    "gp_t030",
+    30,
+    0
+   ],
+   [
+    "gp_t032",
+    32,
+    0
+   ],
+   [
+    "gp_t034",
+    34,
+    0
+   ],
+   [
+    "gp_t036",
+    36,
+    0
+   ],
+   [
+    "gp_t038",
+    38,
+    0
+   ],
+   [
+    "gp_t040",
+    40,
+    0
+   ],
+   [
+    "gp_t042",
+    42,
+    0
+   ],
+   [
+    "gp_t044",
+    44,
+    0
+   ],
+   [
+    "gp_t045",
+    45,
+    0
+   ],
+   [
+    "gp_t046",
+    46,
+    0
+   ],
+   [
+    "gp_t047",
+    47,
+    0
+   ],
+   [
+    "gp_t048",
+    48,
+    0
+   ],
+   [
+    "gp_t050",
+    50,
+    0
+   ],
+   [
+    "gp_t052",
+    52,
+    0
+   ],
+   [
+    "gp_t054",
+    54,
+    0
+   ],
+   [
+    "gp_t056",
+    56,
+    0
+   ],
+   [
+    "gp_t058",
+    58,
+    0
+   ],
+   [
+    "gp_t060",
+    60,
+    0
+   ],
+   [
+    "gp_t062",
+    62,
+    0
+   ],
+   [
+    "gp_t072",
+    72,
+    0
+   ],
+   [
+    "gp_t076",
+    76,
+    0
+   ],
+   [
+    "gp_t080",
+    80,
+    0
+   ],
+   [
+    "gp_t084",
+    84,
+    0
+   ],
+   [
+    "gp_t088",
+    88,
+    0
+   ],
+   [
+    "gp_t092",
+    92,
+    0
+   ],
+   [
+    "gp_t094",
+    94,
+    0
+   ],
+   [
+    "gp_t096",
+    96,
+    0
+   ],
+   [
+    "gp_t100",
+    100,
+    0
+   ],
+   [
+    "gp_t104",
+    104,
+    0
+   ],
+   [
+    "gp_t108",
+    108,
+    0
+   ],
+   [
+    "gp_t110",
+    110,
+    0
+   ],
+   [
+    "gp_t112",
+    112,
+    0
+   ],
+   [
+    "gp_t114",
+    114,
+    0
+   ],
+   [
+    "gp_t124",
+    124,
+    0
+   ],
+   [
+    "gp_t126",
+    126,
+    0
+   ],
+   [
+    "gp_t128",
+    128,
+    0
+   ],
+   [
+    "gp_t130",
+    130,
+    0
+   ],
+   [
+    "gp_t132",
+    132,
+    0
+   ],
+   [
+    "gp_t138",
+    138,
+    0
+   ],
+   [
+    "gp_t140",
+    140,
+    0
+   ],
+   [
+    "gp_t142",
+    142,
+    0
+   ],
+   [
+    "gp_t144",
+    144,
+    0
+   ],
+   [
+    "gp_t146",
+    146,
+    0
+   ],
+   [
+    "gp_t148",
+    148,
+    0
+   ],
+   [
+    "gp_t149",
+    149,
+    0
+   ],
+   [
+    "gp_t150",
+    150,
+    0
+   ],
+   [
+    "gp_t151",
+    151,
+    0
+   ],
+   [
+    "gp_t152",
+    152,
+    0
+   ],
+   [
+    "gp_t154",
+    154,
+    0
+   ],
+   [
+    "gp_t160",
+    160,
+    0
+   ],
+   [
+    "gp_t162",
+    162,
+    0
+   ],
+   [
+    "gp_t164",
+    164,
+    0
+   ],
+   [
+    "gp_t166",
+    166,
+    0
+   ],
+   [
+    "gp_t168",
+    168,
+    0
+   ],
+   [
+    "gp_t170",
+    170,
+    0
+   ],
+   [
+    "gp_t172",
+    172,
+    0
+   ],
+   [
+    "gp_t174",
+    174,
+    0
+   ],
+   [
+    "gp_t176",
+    176,
+    0
+   ],
+   [
+    "gp_t178",
+    178,
+    0
+   ],
+   [
+    "gp_t180",
+    180,
+    0
+   ],
+   [
+    "gp_t183",
+    183,
+    0
+   ],
+   [
+    "gp_t184",
+    184,
+    0
+   ],
+   [
+    "gp_t185",
+    185,
+    0
+   ],
+   [
+    "gp_t186",
+    186,
+    0
+   ],
+   [
+    "gp_t187",
+    187,
+    0
+   ],
+   [
+    "gp_t188",
+    188,
+    0
+   ],
+   [
+    "gp_t189",
+    189,
+    0
+   ],
+   [
+    "gp_t190",
+    190,
+    0
+   ],
+   [
+    "gp_t191",
+    191,
+    0
+   ],
+   [
+    "gp_t192",
+    192,
+    0
+   ],
+   [
+    "gp_t193",
+    193,
+    0
+   ],
+   [
+    "gp_t194",
+    194,
+    0
+   ],
+   [
+    "gp_t196",
+    196,
+    0
+   ],
+   [
+    "gp_t198",
+    198,
+    0
+   ],
+   [
+    "gp_t200",
+    200,
+    0
+   ],
+   [
+    "gp_t202",
+    202,
+    0
+   ],
+   [
+    "gp_t204",
+    204,
+    0
+   ],
+   [
+    "gp_t206",
+    206,
+    0
+   ],
+   [
+    "gp_t208",
+    208,
+    0
+   ],
+   [
+    "gp_t218",
+    218,
+    0
+   ],
+   [
+    "gp_t220",
+    220,
+    0
+   ],
+   [
+    "gp_t222",
+    222,
+    0
+   ],
+   [
+    "gp_t224",
+    224,
+    0
+   ],
+   [
+    "gp_t226",
+    226,
+    0
+   ],
+   [
+    "gp_t228",
+    228,
+    0
+   ],
+   [
+    "gp_t230",
+    230,
+    0
+   ],
+   [
+    "gp_t232",
+    232,
+    0
+   ],
+   [
+    "gp_t234",
+    234,
+    0
+   ],
+   [
+    "gp_t236",
+    236,
+    0
+   ],
+   [
+    "gp_t240",
+    240,
+    0
+   ],
+   [
+    "gp_t242",
+    242,
+    0
+   ],
+   [
+    "gp_t244",
+    244,
+    0
+   ],
+   [
+    "gp_t246",
+    246,
+    0
+   ],
+   [
+    "gp_t250",
+    250,
+    0
+   ],
+   [
+    "gp_t252",
+    252,
+    0
+   ],
+   [
+    "gp_t254",
+    254,
+    0
+   ],
+   [
+    "gp_t256",
+    256,
+    0
+   ],
+   [
+    "gp_t258",
+    258,
+    0
+   ],
+   [
+    "gp_t260",
+    260,
+    0
+   ],
+   [
+    "gp_t264",
+    264,
+    0
+   ],
+   [
+    "gp_t266",
+    266,
+    0
+   ],
+   [
+    "gp_t268",
+    268,
+    0
+   ],
+   [
+    "gp_t272",
+    272,
+    0
+   ],
+   [
+    "gp_t276",
+    276,
+    0
+   ],
+   [
+    "gp_t280",
+    280,
+    0
+   ],
+   [
+    "gp_t284",
+    284,
+    0
+   ],
+   [
+    "gp_t288",
+    288,
+    0
+   ],
+   [
+    "gp_t292",
+    292,
+    0
+   ],
+   [
+    "gp_t296",
+    296,
+    0
+   ]
+  ]
+ },
+ "thumb": [
+  "rush_tv/gp_t024.mp4",
+  1.0,
+  "88 000 $",
+  "EN SOLO",
+  "FLEECA TEQUESTA"
+ ],
+ "tg_msg": "🎬 88 000 $ en solo à la Fleeca de Tequesta — publication auto à 18 h sur les 4 réseaux. Réponds « stop » pour bloquer.",
+ "cfg": {
+  "title": "88 000 $ en solo à la Fleeca de Tequesta dans GTA 6",
+  "style": "v2",
+  "max_shot": 1.0,
+  "music": "music_pack/m1_1114.mp3",
+  "music_offset": 22,
+  "music_volume": 0.16,
+  "logo": "assets/logo_gta6.webp",
+  "handle": "@rockstat433",
+  "caption": "Porte du personnel, chambre forte, coffres individuels et coffre du bureau : 88 000 $ en solo à la Fleeca de Tequesta 💰 Tu tentes avec Jason ou Lucia ? #gta6 #gtavi #gta #gta6news #lucia #argentgta6",
+  "sources": [
+   "https://www.tiktok.com/@incredilags/video/7712417259624336654"
+  ],
+  "sections": [
+   {
+    "id": "hook",
+    "text": "Dans GTA 6, tu peux te faire 88 000 dollars en solo à la banque Fleeca de Tequesta, sans alarme et sans équipe. Je te montre tout, étape par étape.",
+    "clips": [
+     "gp_t024",
+     "gp_t000",
+     "gp_t001",
+     "gp_t002",
+     "gp_t003",
+     "gp_t170",
+     "gp_t172",
+     "gp_t174",
+     "gp_t176",
+     "gp_t178",
+     "gp_t180"
+    ],
+    "fx": [
+     {
+      "type": "logo",
+      "at": 0.0,
+      "dur": 1.5,
+      "y": 640,
+      "width": 640
+     },
+     {
+      "type": "counter",
+      "to": 88000,
+      "suffix": " $",
+      "label": "EN SOLO",
+      "word": "88 000",
+      "dur": 2.2,
+      "y": 700
+     }
+    ]
+   },
+   {
+    "id": "abo",
+    "text": "Abonne-toi et enregistre cette vidéo si tu veux connaître toutes les astuces argent facile dans GTA 6.",
+    "clips": [
+     "gp_t028",
+     "gp_t030",
+     "gp_t032",
+     "gp_t034",
+     "gp_t036",
+     "gp_t038",
+     "gp_t040",
+     "gp_t042"
+    ],
+    "fx": [
+     {
+      "type": "subscribe",
+      "at": 0.0,
+      "dur": 2.6,
+      "y": 700
+     }
+    ]
+   },
+   {
+    "id": "1",
+    "text": "Ouvre ta map et pose un point sur la Fleeca de Tequesta. Selon le jeu, elle rapporte plus de 62 000 dollars, avec des billets marqués et un brouilleur d'encre. Prends une voiture et suis le fourgon blindé jusqu'à la banque.",
+    "clips": [
+     "gp_t004",
+     "gp_t005",
+     "gp_t006",
+     "gp_t007",
+     "gp_t008",
+     "gp_t009",
+     "gp_t044",
+     "gp_t045",
+     "gp_t046",
+     "gp_t047",
+     "gp_t048",
+     "gp_t050",
+     "gp_t052",
+     "gp_t054",
+     "gp_t056",
+     "gp_t058",
+     "gp_t060",
+     "gp_t062"
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "text": "FLEECA TEQUESTA",
+      "word": "Fleeca",
+      "dur": 1.8,
+      "y": 640
+     },
+     {
+      "type": "big",
+      "text": "62 000 $+",
+      "word": "62 000",
+      "dur": 1.6,
+      "y": 700
+     }
+    ]
+   },
+   {
+    "id": "2",
+    "text": "Gare-toi dans la ruelle juste à côté, descends et passe devant le fourgon. Entre dans l'agence, sors ton arme silencieuse, puis va crocheter la porte réservée au personnel, au fond.",
+    "clips": [
+     "gp_t072",
+     "gp_t076",
+     "gp_t080",
+     "gp_t084",
+     "gp_t088",
+     "gp_t092",
+     "gp_t094",
+     "gp_t096",
+     "gp_t100",
+     "gp_t104",
+     "gp_t108",
+     "gp_t110",
+     "gp_t112",
+     "gp_t114",
+     "gp_t124",
+     "gp_t126",
+     "gp_t128",
+     "gp_t130",
+     "gp_t132"
+    ],
+    "fx": [
+     {
+      "type": "alert",
+      "text": "ARME SILENCIEUSE",
+      "word": "silencieuse",
+      "dur": 1.6,
+      "y": 700
+     }
+    ]
+   },
+   {
+    "id": "3",
+    "text": "Avance accroupi dans le couloir, assomme le garde par derrière, et suis le convoyeur : il t'ouvre lui-même la porte de la chambre forte.",
+    "clips": [
+     "gp_t138",
+     "gp_t140",
+     "gp_t142",
+     "gp_t144",
+     "gp_t146",
+     "gp_t148",
+     "gp_t149",
+     "gp_t150",
+     "gp_t151",
+     "gp_t152",
+     "gp_t154",
+     "gp_t160",
+     "gp_t162",
+     "gp_t164",
+     "gp_t166",
+     "gp_t168"
+    ],
+    "fx": [
+     {
+      "type": "sticker",
+      "text": "DISCRET",
+      "word": "accroupi",
+      "dur": 1.6,
+      "y": 640
+     }
+    ]
+   },
+   {
+    "id": "4",
+    "text": "À l'intérieur, vide le chariot de billets marqués, puis force les coffres individuels un par un. Chaque casier cache du cash ou des bijoux.",
+    "clips": [
+     "gp_t183",
+     "gp_t184",
+     "gp_t185",
+     "gp_t186",
+     "gp_t187",
+     "gp_t188",
+     "gp_t189",
+     "gp_t190",
+     "gp_t191",
+     "gp_t192",
+     "gp_t193",
+     "gp_t194",
+     "gp_t196",
+     "gp_t198",
+     "gp_t200",
+     "gp_t202"
+    ],
+    "fx": [
+     {
+      "type": "emoji",
+      "text": "💎",
+      "word": "bijoux",
+      "dur": 1.4,
+      "y": 700
+     }
+    ]
+   },
+   {
+    "id": "5",
+    "text": "En repartant, passe par le bureau : un petit coffre-fort à code t'attend derrière les classeurs. Tape le code, ramasse tout, et sors par l'issue de secours.",
+    "clips": [
+     "gp_t204",
+     "gp_t206",
+     "gp_t208",
+     "gp_t218",
+     "gp_t220",
+     "gp_t222",
+     "gp_t224",
+     "gp_t226",
+     "gp_t228",
+     "gp_t230",
+     "gp_t232",
+     "gp_t234",
+     "gp_t236",
+     "gp_t240",
+     "gp_t242",
+     "gp_t244",
+     "gp_t246"
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "text": "COFFRE DU BUREAU",
+      "word": "coffre-fort",
+      "dur": 1.8,
+      "y": 640
+     }
+    ]
+   },
+   {
+    "id": "6",
+    "text": "Range les sacs dans le coffre de ta voiture, enlève ton bandana, et repars tranquillement à pied. Ensuite, direction le receleur : 88 000 dollars pour les billets marqués.",
+    "clips": [
+     "gp_t250",
+     "gp_t252",
+     "gp_t254",
+     "gp_t256",
+     "gp_t258",
+     "gp_t260",
+     "gp_t264",
+     "gp_t266",
+     "gp_t268",
+     "gp_t272",
+     "gp_t012",
+     "gp_t014",
+     "gp_t016",
+     "gp_t018",
+     "gp_t020",
+     "gp_t022",
+     "gp_t025",
+     "gp_t026"
+    ],
+    "fx": [
+     {
+      "type": "stars",
+      "word": "bandana",
+      "dur": 1.6,
+      "y": 700
+     },
+     {
+      "type": "counter",
+      "to": 88000,
+      "suffix": " $",
+      "label": "BILLETS MARQUÉS",
+      "word": "88 000",
+      "dur": 2.0,
+      "y": 640
+     }
+    ]
+   },
+   {
+    "id": "outro",
+    "text": "Tu préfères braquer la Fleeca ou suivre les fourgons ? Envoie ça à un pote qui joue à GTA 6, et abonne-toi.",
+    "clips": [
+     "gp_t276",
+     "gp_t280",
+     "gp_t284",
+     "gp_t288",
+     "gp_t292",
+     "gp_t296",
+     "gp_t024@0.5"
+    ],
+    "fx": []
+   }
+  ]
+ }
+}
