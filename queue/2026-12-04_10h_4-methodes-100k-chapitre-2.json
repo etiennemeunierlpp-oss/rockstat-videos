@@ -1,0 +1,689 @@
+{
+ "slug": "2026-12-04_10h_4-methodes-100k-chapitre-2",
+ "preset": "v4",
+ "gameplay": {
+  "src": "g-tk1-0412",
+  "zone": [
+   0.03,
+   0.45
+  ],
+  "cuts": [
+   [
+    "gp_t02",
+    2.0,
+    0
+   ],
+   [
+    "gp_t03",
+    3.0,
+    0
+   ],
+   [
+    "gp_t04",
+    4.0,
+    0
+   ],
+   [
+    "gp_t05",
+    5.0,
+    0
+   ],
+   [
+    "gp_t12",
+    12.0,
+    0
+   ],
+   [
+    "gp_t13",
+    13.0,
+    0
+   ],
+   [
+    "gp_t14",
+    14.0,
+    0
+   ],
+   [
+    "gp_t15",
+    15.0,
+    0
+   ],
+   [
+    "gp_t16",
+    16.0,
+    0
+   ],
+   [
+    "gp_t17",
+    17.0,
+    0
+   ],
+   [
+    "gp_t18",
+    18.0,
+    0
+   ],
+   [
+    "gp_t19",
+    19.0,
+    0
+   ],
+   [
+    "gp_t20",
+    20.0,
+    0
+   ],
+   [
+    "gp_t21",
+    21.0,
+    0
+   ],
+   [
+    "gp_t22",
+    22.0,
+    0
+   ],
+   [
+    "gp_t23",
+    23.0,
+    0
+   ],
+   [
+    "gp_t24",
+    24.0,
+    0
+   ],
+   [
+    "gp_t25",
+    25.0,
+    0
+   ],
+   [
+    "gp_t26",
+    26.0,
+    0
+   ],
+   [
+    "gp_t27",
+    27.0,
+    0
+   ],
+   [
+    "gp_t28",
+    28.0,
+    0
+   ],
+   [
+    "gp_t29",
+    29.0,
+    0
+   ],
+   [
+    "gp_t30",
+    30.0,
+    0
+   ],
+   [
+    "gp_t31",
+    31.0,
+    0
+   ],
+   [
+    "gp_t32",
+    32.0,
+    0
+   ],
+   [
+    "gp_t33",
+    33.0,
+    0
+   ],
+   [
+    "gp_t34",
+    34.0,
+    0
+   ],
+   [
+    "gp_t35",
+    35.0,
+    0
+   ],
+   [
+    "gp_t36",
+    36.0,
+    0
+   ],
+   [
+    "gp_t37",
+    37.0,
+    0
+   ],
+   [
+    "gp_t38",
+    38.0,
+    0
+   ],
+   [
+    "gp_t39",
+    39.0,
+    0
+   ],
+   [
+    "gp_t40",
+    40.0,
+    0
+   ],
+   [
+    "gp_t41",
+    41.0,
+    0
+   ],
+   [
+    "gp_t42",
+    42.0,
+    0
+   ],
+   [
+    "gp_t43",
+    43.0,
+    0
+   ],
+   [
+    "gp_t44",
+    44.0,
+    0
+   ],
+   [
+    "gp_t45",
+    45.0,
+    0
+   ],
+   [
+    "gp_t46",
+    46.0,
+    0
+   ],
+   [
+    "gp_t47",
+    47.0,
+    0
+   ],
+   [
+    "gp_t50",
+    50.0,
+    0
+   ],
+   [
+    "gp_t51",
+    51.0,
+    0
+   ],
+   [
+    "gp_t52",
+    52.0,
+    0
+   ],
+   [
+    "gp_t53",
+    53.0,
+    0
+   ],
+   [
+    "gp_t54",
+    54.0,
+    0
+   ],
+   [
+    "gp_t55",
+    55.0,
+    0
+   ],
+   [
+    "gp_t56",
+    56.0,
+    0
+   ],
+   [
+    "gp_t57",
+    57.0,
+    0
+   ],
+   [
+    "gp_t58",
+    58.0,
+    0
+   ],
+   [
+    "gp_t59",
+    59.0,
+    0
+   ],
+   [
+    "gp_t60",
+    60.0,
+    0
+   ],
+   [
+    "gp_t61",
+    61.0,
+    0
+   ],
+   [
+    "gp_t62",
+    62.0,
+    0
+   ],
+   [
+    "gp_t63",
+    63.0,
+    0
+   ],
+   [
+    "gp_t64",
+    64.0,
+    0
+   ],
+   [
+    "gp_t65",
+    65.0,
+    0
+   ],
+   [
+    "gp_t66",
+    66.0,
+    0
+   ],
+   [
+    "gp_t67",
+    67.0,
+    0
+   ],
+   [
+    "gp_t68",
+    68.0,
+    0
+   ],
+   [
+    "gp_t69",
+    69.0,
+    0
+   ],
+   [
+    "gp_t70",
+    70.0,
+    0
+   ],
+   [
+    "gp_t71",
+    71.0,
+    0
+   ],
+   [
+    "gp_t72",
+    72.0,
+    0
+   ],
+   [
+    "gp_t73",
+    73.0,
+    0
+   ],
+   [
+    "gp_t74",
+    74.0,
+    0
+   ],
+   [
+    "gp_t75",
+    75.0,
+    0
+   ],
+   [
+    "gp_t76",
+    76.0,
+    0
+   ],
+   [
+    "gp_t77",
+    77.0,
+    0
+   ],
+   [
+    "gp_t78",
+    78.0,
+    0
+   ],
+   [
+    "gp_t79",
+    79.0,
+    0
+   ],
+   [
+    "gp_t80",
+    80.0,
+    0
+   ],
+   [
+    "gp_t81",
+    81.0,
+    0
+   ],
+   [
+    "gp_hook",
+    82.0,
+    0
+   ],
+   [
+    "gp_t83",
+    83.0,
+    0
+   ],
+   [
+    "gp_t84",
+    84.0,
+    0
+   ],
+   [
+    "gp_t85",
+    85.0,
+    0
+   ],
+   [
+    "gp_t86",
+    86.0,
+    0
+   ],
+   [
+    "gp_t87",
+    87.0,
+    0
+   ],
+   [
+    "gp_t88",
+    88.0,
+    0
+   ],
+   [
+    "gp_t89",
+    89.0,
+    0
+   ],
+   [
+    "gp_t90",
+    90.0,
+    0
+   ],
+   [
+    "gp_t91",
+    91.0,
+    0
+   ],
+   [
+    "gp_t92",
+    92.0,
+    0
+   ],
+   [
+    "gp_t93",
+    93.0,
+    0
+   ],
+   [
+    "gp_t94",
+    94.0,
+    0
+   ],
+   [
+    "gp_t95",
+    95.0,
+    0
+   ]
+  ]
+ },
+ "thumb": [
+  "rush_tv/gp_hook.mp4",
+  1.0,
+  "100 000 $",
+  "4 MÉTHODES",
+  "CHAPITRE 2"
+ ],
+ "tg_msg": "🎬 4 méthodes pour 100 000 $ dans GTA 6 — publication auto à 10 h sur les 4 réseaux. Réponds « stop » pour bloquer.",
+ "cfg": {
+  "title": "4 méthodes pour 100 000 $ dans GTA 6",
+  "style": "v2",
+  "max_shot": 1.2,
+  "music": "music_pack/m1_1114.mp3",
+  "music_offset": 22,
+  "music_volume": 0.16,
+  "logo": "assets/logo_gta6.webp",
+  "handle": "@rockstat433",
+  "caption": "4 façons de se faire de l'argent dans GTA 6 comparées : une seule vaut vraiment le coup 💰 Tu utilises laquelle ? #gta6 #gtavi #gta #gta6news #lucia #argentgta6",
+  "sources": [
+   "https://www.tiktok.com/@weissstudiode/video/7710528403476073760"
+  ],
+  "sections": [
+   {
+    "id": "hook",
+    "text": "Dans GTA 6, tu peux atteindre 100 000 dollars dès le chapitre 2. Voici 4 méthodes pour se faire de l'argent comparées, et la dernière écrase toutes les autres.",
+    "fx": [
+     {
+      "type": "logo",
+      "at": 0.0,
+      "dur": 1.5,
+      "y": 640,
+      "width": 640
+     },
+     {
+      "type": "counter",
+      "to": 100000,
+      "suffix": " $",
+      "label": "DÈS LE CHAPITRE 2",
+      "word": "100 000",
+      "dur": 2.2,
+      "y": 700
+     }
+    ],
+    "clips": [
+     "gp_hook",
+     "gp_t83",
+     "gp_t02",
+     "gp_t03",
+     "gp_t04",
+     "gp_t05",
+     "gp_t84",
+     "gp_t85",
+     "gp_t86",
+     "gp_t87"
+    ]
+   },
+   {
+    "id": "abo",
+    "text": "Abonne-toi et enregistre cette vidéo si tu veux connaître toutes les astuces argent facile dans GTA 6.",
+    "fx": [
+     {
+      "type": "subscribe",
+      "at": 0.0,
+      "dur": 2.6,
+      "y": 700
+     }
+    ],
+    "clips": [
+     "gp_t88",
+     "gp_t89",
+     "gp_t90",
+     "gp_t91",
+     "gp_t92",
+     "gp_t93"
+    ]
+   },
+   {
+    "id": "1",
+    "text": "Première méthode : les zones de gangs, en jaune sur ta carte. Comme cette villa de Vespucci Island : entre 3 200 et 7 200 dollars de butin, et même des armes. Le problème, c'est que c'est très gardé, tu ressors rarement sans violence, et la zone met une éternité à se recharger.",
+    "fx": [
+     {
+      "type": "label",
+      "text": "ZONES JAUNES",
+      "word": "jaune",
+      "dur": 1.8,
+      "y": 640
+     },
+     {
+      "type": "big",
+      "text": "3 200 – 7 200 $",
+      "word": "3 200",
+      "dur": 1.8,
+      "y": 700
+     }
+    ],
+    "clips": [
+     "gp_t14",
+     "gp_t15",
+     "gp_t12",
+     "gp_t13",
+     "gp_t16",
+     "gp_t17",
+     "gp_t18",
+     "gp_t19",
+     "gp_t20",
+     "gp_t21",
+     "gp_t22",
+     "gp_t23",
+     "gp_t24",
+     "gp_t25",
+     "gp_t26",
+     "gp_t27",
+     "gp_t28",
+     "gp_t29",
+     "gp_t30",
+     "gp_t31"
+    ]
+   },
+   {
+    "id": "2",
+    "text": "Deuxième méthode : les braquages, comme la bijouterie The Siren's Chest. La carte annonce jusqu'à 10 000 dollars, mais au final il ne reste qu'environ 5 000. Beaucoup trop d'efforts pour ça.",
+    "fx": [
+     {
+      "type": "alert",
+      "text": "5 000 $ SEULEMENT",
+      "word": "environ",
+      "dur": 1.8,
+      "y": 640
+     }
+    ],
+    "clips": [
+     "gp_t36",
+     "gp_t37",
+     "gp_t32",
+     "gp_t33",
+     "gp_t34",
+     "gp_t35",
+     "gp_t38",
+     "gp_t39",
+     "gp_t40",
+     "gp_t41",
+     "gp_t42",
+     "gp_t43"
+    ]
+   },
+   {
+    "id": "3",
+    "text": "Troisième méthode : revendre des voitures volées. Franchement, la paie reste beaucoup trop faible.",
+    "fx": [
+     {
+      "type": "emoji",
+      "text": "👎",
+      "word": "faible",
+      "dur": 1.4,
+      "y": 700
+     }
+    ],
+    "clips": [
+     "gp_t44",
+     "gp_t45",
+     "gp_t46",
+     "gp_t47",
+     "gp_t44@1.5",
+     "gp_t46@1.5"
+    ]
+   },
+   {
+    "id": "4",
+    "text": "Et la meilleure : la planque aux sacs du sud de Vice-Dale. Gare ta camionnette devant et remplis-la de sacs. Une seule cargaison vaut jusqu'à 43 000 dollars chez Dunk. Ensuite, laisse la camionnette sur place, prends une autre voiture et va déposer ton argent au distributeur. Puis reviens : selon le temps passé loin, la planque se remplit à nouveau.",
+    "fx": [
+     {
+      "type": "counter",
+      "to": 43000,
+      "suffix": " $",
+      "label": "PAR CARGAISON",
+      "word": "43 000",
+      "dur": 2.0,
+      "y": 640
+     },
+     {
+      "type": "sticker",
+      "text": "ELLE SE REMPLIT À NOUVEAU",
+      "word": "nouveau",
+      "dur": 1.8,
+      "y": 700
+     }
+    ],
+    "clips": [
+     "gp_t78",
+     "gp_t79",
+     "gp_t50",
+     "gp_t51",
+     "gp_t52",
+     "gp_t53",
+     "gp_t54",
+     "gp_t55",
+     "gp_t56",
+     "gp_t57",
+     "gp_t58",
+     "gp_t59",
+     "gp_t60",
+     "gp_t61",
+     "gp_t62",
+     "gp_t63",
+     "gp_t64",
+     "gp_t65",
+     "gp_t66",
+     "gp_t67",
+     "gp_t68",
+     "gp_t69",
+     "gp_t70",
+     "gp_t71",
+     "gp_t72",
+     "gp_t73",
+     "gp_t74",
+     "gp_t75",
+     "gp_t76",
+     "gp_t77",
+     "gp_t80",
+     "gp_t81"
+    ]
+   },
+   {
+    "id": "outro",
+    "text": "Et toi, quelle méthode tu utilises pour te faire de l'argent ? Envoie ça à un pote qui joue à GTA 6, et abonne-toi.",
+    "fx": [
+     {
+      "type": "emoji",
+      "text": "💰",
+      "word": "argent",
+      "dur": 1.4,
+      "y": 640
+     }
+    ],
+    "clips": [
+     "gp_t94",
+     "gp_t95",
+     "gp_t62@0.5",
+     "gp_t63@0.5",
+     "gp_t60@0.5",
+     "gp_t84@0.5",
+     "gp_hook@0.5"
+    ]
+   }
+  ]
+ }
+}
