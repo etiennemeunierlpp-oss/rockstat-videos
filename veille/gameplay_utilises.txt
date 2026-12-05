@@ -38,3 +38,5 @@ tk3-0312 2026-12-03 (écartée : doublon camionnettes Apollo + switch + Scooter 
 tk4-0312 2026-12-03 2026-12-03_18h_fleeca-tequesta-88k-solo
 tk1-0412 2026-12-04 2026-12-04_10h_4-methodes-100k-chapitre-2
 tk3-0412 2026-12-04 2026-12-04_18h_sac-invisible-450k-apres-maj
+tk1-0512 2026-12-05 2026-12-05_10h_debloquer-chambres-fortes-yasmani
+tk2-0512 2026-12-05 (écartée : doublon Jason vend les sacs seul 02/12)
