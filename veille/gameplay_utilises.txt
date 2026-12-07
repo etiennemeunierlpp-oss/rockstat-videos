@@ -41,3 +41,5 @@ tk3-0412 2026-12-04 2026-12-04_18h_sac-invisible-450k-apres-maj
 tk1-0512 2026-12-05 2026-12-05_10h_debloquer-chambres-fortes-yasmani
 tk2-0512 2026-12-05 (écartée : doublon Jason vend les sacs seul 02/12)
 tk1-0612 2026-12-06 (écartée : doublon glitch RideMe/Dunk 15 600 $)
+tk1-0712 2026-12-07 2026-12-07_10h_cabane-tallaloko-67k
+tk2-0712 2026-12-07 (écartée : doublon bearpig chambres fortes 05/12)

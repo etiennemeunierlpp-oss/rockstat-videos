@@ -1,0 +1,824 @@
+{
+ "slug": "2026-12-07_10h_cabane-tallaloko-67k",
+ "preset": "v4",
+ "gameplay": {
+  "src": "g-tk1-0712",
+  "zone": [
+   0.0,
+   0.76
+  ],
+  "cuts": [
+   [
+    "gp_hook",
+    161.0,
+    0
+   ],
+   [
+    "gp_t000",
+    0.0,
+    0
+   ],
+   [
+    "gp_t004",
+    4.0,
+    0
+   ],
+   [
+    "gp_t005",
+    5.0,
+    0
+   ],
+   [
+    "gp_t006",
+    6.0,
+    0
+   ],
+   [
+    "gp_t007",
+    7.0,
+    0
+   ],
+   [
+    "gp_t008",
+    8.0,
+    0
+   ],
+   [
+    "gp_t009",
+    9.0,
+    0
+   ],
+   [
+    "gp_t010",
+    10.0,
+    0
+   ],
+   [
+    "gp_t011",
+    11.0,
+    0
+   ],
+   [
+    "gp_t012",
+    12.0,
+    0
+   ],
+   [
+    "gp_t013",
+    13.0,
+    0
+   ],
+   [
+    "gp_t014",
+    14.0,
+    0
+   ],
+   [
+    "gp_t015",
+    15.0,
+    0
+   ],
+   [
+    "gp_t016",
+    16.0,
+    0
+   ],
+   [
+    "gp_t017",
+    17.0,
+    0
+   ],
+   [
+    "gp_t018",
+    18.0,
+    0
+   ],
+   [
+    "gp_t019",
+    19.0,
+    0
+   ],
+   [
+    "gp_t021",
+    21.0,
+    0
+   ],
+   [
+    "gp_t022",
+    22.0,
+    0
+   ],
+   [
+    "gp_t023",
+    23.0,
+    0
+   ],
+   [
+    "gp_t024",
+    24.0,
+    0
+   ],
+   [
+    "gp_t025",
+    25.0,
+    0
+   ],
+   [
+    "gp_t026",
+    26.0,
+    0
+   ],
+   [
+    "gp_t027",
+    27.0,
+    0
+   ],
+   [
+    "gp_t028",
+    28.0,
+    0
+   ],
+   [
+    "gp_t029",
+    29.0,
+    0
+   ],
+   [
+    "gp_t030",
+    30.0,
+    0
+   ],
+   [
+    "gp_t032",
+    32.0,
+    0
+   ],
+   [
+    "gp_t034",
+    34.0,
+    0
+   ],
+   [
+    "gp_t035",
+    35.0,
+    0
+   ],
+   [
+    "gp_t036",
+    36.0,
+    0
+   ],
+   [
+    "gp_t037",
+    37.0,
+    0
+   ],
+   [
+    "gp_t038",
+    38.0,
+    0
+   ],
+   [
+    "gp_t040",
+    40.0,
+    0
+   ],
+   [
+    "gp_t042",
+    42.0,
+    0
+   ],
+   [
+    "gp_t044",
+    44.0,
+    0
+   ],
+   [
+    "gp_t046",
+    46.0,
+    0
+   ],
+   [
+    "gp_t048",
+    48.0,
+    0
+   ],
+   [
+    "gp_t050",
+    50.0,
+    0
+   ],
+   [
+    "gp_t052",
+    52.0,
+    0
+   ],
+   [
+    "gp_t054",
+    54.0,
+    0
+   ],
+   [
+    "gp_t056",
+    56.0,
+    0
+   ],
+   [
+    "gp_t058",
+    58.0,
+    0
+   ],
+   [
+    "gp_t064",
+    64.0,
+    0
+   ],
+   [
+    "gp_t066",
+    66.0,
+    0
+   ],
+   [
+    "gp_t068",
+    68.0,
+    0
+   ],
+   [
+    "gp_t070",
+    70.0,
+    0
+   ],
+   [
+    "gp_t072",
+    72.0,
+    0
+   ],
+   [
+    "gp_t074",
+    74.0,
+    0
+   ],
+   [
+    "gp_t076",
+    76.0,
+    0
+   ],
+   [
+    "gp_t078",
+    78.0,
+    0
+   ],
+   [
+    "gp_t086",
+    86.0,
+    0
+   ],
+   [
+    "gp_t087",
+    87.0,
+    0
+   ],
+   [
+    "gp_t088",
+    88.0,
+    0
+   ],
+   [
+    "gp_t089",
+    89.0,
+    0
+   ],
+   [
+    "gp_t090",
+    90.0,
+    0
+   ],
+   [
+    "gp_t091",
+    91.0,
+    0
+   ],
+   [
+    "gp_t092",
+    92.0,
+    0
+   ],
+   [
+    "gp_t093",
+    93.0,
+    0
+   ],
+   [
+    "gp_t096",
+    96.0,
+    0
+   ],
+   [
+    "gp_t097",
+    97.0,
+    0
+   ],
+   [
+    "gp_t098",
+    98.0,
+    0
+   ],
+   [
+    "gp_t100",
+    100.0,
+    0
+   ],
+   [
+    "gp_t104",
+    104.0,
+    0
+   ],
+   [
+    "gp_t110",
+    110.0,
+    0
+   ],
+   [
+    "gp_t112",
+    112.0,
+    0
+   ],
+   [
+    "gp_t114",
+    114.0,
+    0
+   ],
+   [
+    "gp_t116",
+    116.0,
+    0
+   ],
+   [
+    "gp_t118",
+    118.0,
+    0
+   ],
+   [
+    "gp_t126",
+    126.0,
+    0
+   ],
+   [
+    "gp_t127",
+    127.0,
+    0
+   ],
+   [
+    "gp_t128",
+    128.0,
+    0
+   ],
+   [
+    "gp_t129",
+    129.0,
+    0
+   ],
+   [
+    "gp_t130",
+    130.0,
+    0
+   ],
+   [
+    "gp_t131",
+    131.0,
+    0
+   ],
+   [
+    "gp_t132",
+    132.0,
+    0
+   ],
+   [
+    "gp_t133",
+    133.0,
+    0
+   ],
+   [
+    "gp_t134",
+    134.0,
+    0
+   ],
+   [
+    "gp_t136",
+    136.0,
+    0
+   ],
+   [
+    "gp_t137",
+    137.0,
+    0
+   ],
+   [
+    "gp_t138",
+    138.0,
+    0
+   ],
+   [
+    "gp_t139",
+    139.0,
+    0
+   ],
+   [
+    "gp_t140",
+    140.0,
+    0
+   ],
+   [
+    "gp_t142",
+    142.0,
+    0
+   ],
+   [
+    "gp_t143",
+    143.0,
+    0
+   ],
+   [
+    "gp_t144",
+    144.0,
+    0
+   ],
+   [
+    "gp_t145",
+    145.0,
+    0
+   ],
+   [
+    "gp_t146",
+    146.0,
+    0
+   ],
+   [
+    "gp_t147",
+    147.0,
+    0
+   ],
+   [
+    "gp_t148",
+    148.0,
+    0
+   ],
+   [
+    "gp_t150",
+    150.0,
+    0
+   ],
+   [
+    "gp_t151",
+    151.0,
+    0
+   ],
+   [
+    "gp_t152",
+    152.0,
+    0
+   ],
+   [
+    "gp_t153",
+    153.0,
+    0
+   ],
+   [
+    "gp_t154",
+    154.0,
+    0
+   ],
+   [
+    "gp_t155",
+    155.0,
+    0
+   ],
+   [
+    "gp_t156",
+    156.0,
+    0
+   ],
+   [
+    "gp_t157",
+    157.0,
+    0
+   ],
+   [
+    "gp_t158",
+    158.0,
+    0
+   ],
+   [
+    "gp_t159",
+    159.0,
+    0
+   ],
+   [
+    "gp_t160",
+    160.0,
+    0
+   ],
+   [
+    "gp_t162",
+    162.0,
+    0
+   ],
+   [
+    "gp_t163",
+    163.0,
+    0
+   ],
+   [
+    "gp_t164",
+    164.0,
+    0
+   ],
+   [
+    "gp_t165",
+    165.0,
+    0
+   ],
+   [
+    "gp_t166",
+    166.0,
+    0
+   ],
+   [
+    "gp_t170",
+    170.0,
+    0
+   ]
+  ]
+ },
+ "thumb": [
+  "rush_tv/gp_hook.mp4",
+  1.0,
+  "67 200 $",
+  "CABANE SECRÈTE",
+  "COUTEAU LÉGENDAIRE"
+ ],
+ "tg_msg": "🎬 La cabane secrète à 67 200 $ de GTA 6 — publication auto à 10 h sur les 4 réseaux. Réponds « stop » pour bloquer.",
+ "cfg": {
+  "title": "La cabane secrète à 67 200 $ de GTA 6",
+  "style": "v2",
+  "max_shot": 1.0,
+  "music": "music_pack/m1_1114.mp3",
+  "music_offset": 22,
+  "music_volume": 0.16,
+  "logo": "assets/logo_gta6.webp",
+  "handle": "@rockstat433",
+  "caption": "Une cabane cachée au lac Tallaloko : 67 200 $ de bijoux + un couteau légendaire 🔪💰 Tu l'avais trouvée ? #gta6 #gtavi #gta #gta6news #lucia #argentgta6",
+  "sources": [
+   "https://www.tiktok.com/@mislead/video/7712732130987560205",
+   "https://gta6.house/library/locations/tallaloko-ritual-room",
+   "https://beebom.com/gta-6-secret-cabin-location-70k-loot-tallaloko-knife/"
+  ],
+  "sections": [
+   {
+    "id": "hook",
+    "text": "Dans GTA 6, tu peux te faire 67 200 dollars de bijoux d'un coup, plus un couteau légendaire, grâce à une cabane secrète que presque personne n'a trouvée.",
+    "clips": [
+     "gp_hook",
+     "gp_t008",
+     "gp_t009",
+     "gp_t000",
+     "gp_t004",
+     "gp_t005",
+     "gp_t006",
+     "gp_t007",
+     "gp_t010",
+     "gp_t011",
+     "gp_t152",
+     "gp_t153",
+     "gp_t164"
+    ],
+    "fx": [
+     {
+      "type": "logo",
+      "at": 0.0,
+      "dur": 1.5,
+      "y": 640,
+      "width": 640
+     },
+     {
+      "type": "counter",
+      "to": 67200,
+      "suffix": " $",
+      "label": "DE BIJOUX",
+      "word": "67 200",
+      "dur": 2.2,
+      "y": 700
+     }
+    ]
+   },
+   {
+    "id": "abo",
+    "text": "Abonne-toi et enregistre cette vidéo si tu veux connaître toutes les astuces argent facile dans GTA 6.",
+    "clips": [
+     "gp_t019",
+     "gp_t021",
+     "gp_t022",
+     "gp_t023",
+     "gp_t050",
+     "gp_t052",
+     "gp_t054",
+     "gp_t056"
+    ],
+    "fx": [
+     {
+      "type": "subscribe",
+      "at": 0.0,
+      "dur": 2.6,
+      "y": 700
+     }
+    ]
+   },
+   {
+    "id": "1",
+    "text": "Tout commence en mer. Monte sur le bateau de plongée, prends l'équipement de plongée sur le pont et saute à l'eau. Descends tout au fond, jusqu'au centre de recherche sous-marin.",
+    "clips": [
+     "gp_t012",
+     "gp_t013",
+     "gp_t014",
+     "gp_t015",
+     "gp_t016",
+     "gp_t017",
+     "gp_t018",
+     "gp_t024",
+     "gp_t025",
+     "gp_t026",
+     "gp_t027",
+     "gp_t028",
+     "gp_t029",
+     "gp_t030"
+    ],
+    "fx": [
+     {
+      "type": "label",
+      "text": "ÉQUIPEMENT DE PLONGÉE",
+      "word": "équipement",
+      "dur": 1.8,
+      "y": 640
+     }
+    ]
+   },
+   {
+    "id": "2",
+    "text": "À l'intérieur, fouille l'ordinateur : les mails parlent d'une météorite et donnent le nouveau code du coffre-fort. Ouvre le coffre, récupère ce qu'il y a dedans, puis remonte au bateau.",
+    "clips": [
+     "gp_t032",
+     "gp_t034",
+     "gp_t035",
+     "gp_t036",
+     "gp_t037",
+     "gp_t038",
+     "gp_t040",
+     "gp_t042",
+     "gp_t046",
+     "gp_t064",
+     "gp_t066",
+     "gp_t068",
+     "gp_t070",
+     "gp_t074",
+     "gp_t076",
+     "gp_t078"
+    ],
+    "fx": [
+     {
+      "type": "alert",
+      "text": "COFFRE-FORT",
+      "word": "coffre-fort",
+      "dur": 1.6,
+      "y": 700
+     }
+    ]
+   },
+   {
+    "id": "3",
+    "text": "Ensuite, file à la boutique de Popper's Bay. Dans le bureau du fond, l'ordinateur reçoit un mail avec une photo : c'est l'indice qui mène au lac Tallaloko, dans East Lummox County.",
+    "clips": [
+     "gp_t088",
+     "gp_t089",
+     "gp_t090",
+     "gp_t091",
+     "gp_t092",
+     "gp_t093",
+     "gp_t096",
+     "gp_t097",
+     "gp_t098",
+     "gp_t100",
+     "gp_t104",
+     "gp_t110",
+     "gp_t112",
+     "gp_t114",
+     "gp_t116",
+     "gp_t118"
+    ],
+    "fx": [
+     {
+      "type": "sticker",
+      "text": "LAC TALLALOKO",
+      "word": "Tallaloko",
+      "dur": 1.8,
+      "y": 640
+     }
+    ]
+   },
+   {
+    "id": "4",
+    "text": "Attends la nuit et fais le tour du lac jusqu'à la cabane cachée dans les arbres. Crochète la grille, monte à l'étage, et sur la porte verrouillée tape le code 7 3 0 4.",
+    "clips": [
+     "gp_t126",
+     "gp_t127",
+     "gp_t128",
+     "gp_t129",
+     "gp_t130",
+     "gp_t131",
+     "gp_t132",
+     "gp_t133",
+     "gp_t134",
+     "gp_t136",
+     "gp_t137",
+     "gp_t138",
+     "gp_t139",
+     "gp_t140",
+     "gp_t142",
+     "gp_t146",
+     "gp_t147"
+    ],
+    "fx": [
+     {
+      "type": "big",
+      "text": "CODE 7304",
+      "word": "code",
+      "dur": 1.8,
+      "y": 700
+     }
+    ]
+   },
+   {
+    "id": "5",
+    "text": "Derrière, une salle rituelle éclairée à la bougie. Ramasse le couteau Tallaloko, puis fouille toute la pièce : bijoux, cash et même une carte à collectionner. Revends les bijoux au receleur : 67 200 dollars selon les guides.",
+    "clips": [
+     "gp_t143",
+     "gp_t144",
+     "gp_t145",
+     "gp_t148",
+     "gp_t150",
+     "gp_t151",
+     "gp_t154",
+     "gp_t155",
+     "gp_t156",
+     "gp_t157",
+     "gp_t158",
+     "gp_t159",
+     "gp_t160",
+     "gp_t162",
+     "gp_t163",
+     "gp_t165",
+     "gp_t166",
+     "gp_t170"
+    ],
+    "fx": [
+     {
+      "type": "emoji",
+      "text": "🔪",
+      "word": "couteau",
+      "dur": 1.4,
+      "y": 640
+     },
+     {
+      "type": "counter",
+      "to": 67200,
+      "suffix": " $",
+      "label": "REVENTE",
+      "word": "67 200",
+      "dur": 2.0,
+      "y": 700
+     }
+    ]
+   },
+   {
+    "id": "outro",
+    "text": "Tu connaissais cette cabane ? Dis-le en commentaire. Envoie ça à un pote qui joue à GTA 6, et abonne-toi.",
+    "clips": [
+     "gp_t044",
+     "gp_t048",
+     "gp_t058",
+     "gp_t086",
+     "gp_t087",
+     "gp_t072",
+     "gp_hook@0.5"
+    ],
+    "fx": [
+     {
+      "type": "stars",
+      "word": "cabane",
+      "dur": 1.6,
+      "y": 640
+     }
+    ]
+   }
+  ]
+ }
+}
