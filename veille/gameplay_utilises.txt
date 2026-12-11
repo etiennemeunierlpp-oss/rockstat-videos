@@ -54,3 +54,5 @@ tk2-1012 2026-12-10 (écartée : entrepôt Waxman Island ~39 000 $, < 60 000 $)
 tk3-1012 2026-12-10 (écartée : doublon glitch coffre + sauvegarde 01/12)
 tk4-1012 2026-12-10 (écartée : ATM, facecam, aucun montant ≥ 60 000 $)
 veille 10h 2026-12-11 : 3 recherches TikTok, que des vidéos déjà utilisées ou doublons (fourgon blindé @tiktokalnuke = sujet du 02/12) — rien d'exploitable
+tk1-1112 2026-12-11 (écartée : doublon glitch garage chez Dunk 30/11, OLLMS)
+veille 18h 2026-12-11 : 4 recherches TikTok, rien de neuf ≥ 60 000 $ hors doublons
