@@ -53,3 +53,4 @@ tk1-1012 2026-12-10 (écartée : doublon chambres fortes Yasmani 05/12)
 tk2-1012 2026-12-10 (écartée : entrepôt Waxman Island ~39 000 $, < 60 000 $)
 tk3-1012 2026-12-10 (écartée : doublon glitch coffre + sauvegarde 01/12)
 tk4-1012 2026-12-10 (écartée : ATM, facecam, aucun montant ≥ 60 000 $)
+veille 10h 2026-12-11 : 3 recherches TikTok, que des vidéos déjà utilisées ou doublons (fourgon blindé @tiktokalnuke = sujet du 02/12) — rien d'exploitable
